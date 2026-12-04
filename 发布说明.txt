@@ -1,0 +1,24 @@
+听读 · 开源发布说明
+====================
+
+你醒来后只需做一件事：
+
+  双击 D:\听读\一键发布到GitHub.bat
+
+脚本会自动完成：
+  1. 借用 GitHub Desktop 的登录态
+  2. 创建公开仓库 https://github.com/147247/tingdu
+  3. 上传 9 个源文件（大素材已排除）
+  4. 显示仓库地址
+
+如果脚本提示要令牌（小概率）：
+  1. 浏览器打开 https://github.com/settings/tokens
+  2. Generate new token (classic) → 勾选 repo → 生成并复制
+  3. 重新双击脚本，粘贴令牌回车
+
+发布后仓库地址：https://github.com/147247/tingdu
+
+备注：
+- 已排除 _原始工程（73MB 视频素材）和 _旧版备份，这些不适合开源
+- 本地 git 仓库已初始化在 D:\听读，首次提交已完成
+- LICENSE 是 MIT，README 和文档都已就位

@@ -1,0 +1,11 @@
+.wrangler/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+tools/
+site.zip
+
+# 原始工程素材与旧版备份：含音视频、压缩包等大文件，不纳入开源仓库
+_原始工程/
+_旧版备份/
